@@ -15,4 +15,6 @@ I have the source code for each major parts of the game including:-
 
 The code for the game parts from the Title Screen onwards can be assembled and executed from within VSCode with the Amiga Assembly plug-in installed.
 
+More detailed information regarding the code can be found in the readme.md files contained within the code repos themselves.
+
 
