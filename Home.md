@@ -1,11 +1,18 @@
-# Batman
-Batman The Movie, Amiga, 2 Disk Europe, Ocean
+# Batman The Movie, Amiga, 2 Disk Europe, Ocean
 
-This repo will contain the result of my attempt to reverse engineer the 2 Disk version of Batman The Movie for the Amiga. It was one of the first games I played on my own Amiga 500.
+This contains the result of my reverse engineering of the 2 Disk version of Batman The Movie for the Amiga. It was one of the first games I played on my own Amiga 500. Having received the Batman A500 Pack for Christmas at the end of the 80's it's a game that has brought much enjoyment over the years. 
 
-Firstly, I will be reversing the boot loader and ripping the files from the disk. I intend to document as much of the code as I can along the way. 
+I have the source code for each major parts of the game including:-
+* Boot Loader
+* Game Loader (including decoded disk protection routines)
+* Title Screen
+* Panel (Score Panel)
+* Level 1 - Axis Chemicals (Code1)
+* Level 2 - Batmobile (code)
+* Level 3 - Batcave (batcave)
+* Level 4 - Batwing (code)
+* Level 5 - Cathedral (code5)
 
-2024-03-27 - I have ripped the raw files from both disks, need to upload to the repo.
+The code for the game parts from the Title Screen onwards can be assembled and executed from within VSCode with the Amiga Assembly plug-in installed.
 
-2024-03-26 - Up to this point I have successfully ripped the game loader, documented it and modified it sufficently to get the game to boot without the copy protection kicking in. I've decoded and disassembled the Rob Northen protection and spent some time understanding how it works. I need to upload these files to this repo.
 
